@@ -1,0 +1,17 @@
+name: Email Step Workflow
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 23f3001077@ds.study.iitm.ac.in - echo
+        run: |
+          echo "This workflow contains the required email in the step name."
